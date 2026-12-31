@@ -95,7 +95,82 @@ void buyerpanel()
 
     bill ();
 }
+void sellerpanel()
+{
+    int choice;
+    int price, quantity;
+    int stock = 50;
 
+    cout<<"\n====== SELLER PANEL ======\n";
+
+    cout<<"\n1. View Food Menu";
+    cout<<"\n2. Add Food Item";
+    cout<<"\n3. View Stock";
+    cout<<"\n4. Update Stock";
+
+    cout<<"\nEnter Choice: ";
+    cin>>choice;
+
+    switch(choice)
+    {
+        // MEMBER 1: MENU MANAGEMENT
+
+        case 1:
+            cout<<"\n====== FOOD MENU ======\n";
+            cout<<"1. Burger - Rs. 300\n";
+            cout<<"2. Pizza - Rs. 800\n";
+            cout<<"3. Sandwich - Rs. 250\n";
+            cout<<"4. Fries - Rs. 200\n";
+            break;
+
+        case 2:
+        {
+            string food;
+
+            cout<<"\nEnter Food Name: ";
+            cin>>food;
+
+            cout<<"Enter Food Price: ";
+            cin>>price;
+
+            if(price > 0)
+            {
+                cout<<"\nFood Added Successfully!";
+                cout<<"\nFood: "<<food;
+                cout<<"\nPrice: Rs. "<<price;
+            }
+            else
+            {
+                cout<<"\nInvalid Price!";
+            }
+            break;
+        }
+
+        // MEMBER 2: STOCK MANAGEMENT
+
+        case 3:
+            cout<<"\nAvailable Stock: "<<stock;
+            break;
+
+        case 4:
+            cout<<"\nEnter New Stock Quantity: ";
+            cin>>quantity;
+
+            if(quantity >= 0)
+            {
+                stock = quantity;
+                cout<<"\nStock Updated Successfully!";
+            }
+            else
+            {
+                cout<<"\nInvalid Quantity!";
+            }
+            break;
+
+        default:
+            cout<<"\nInvalid Choice!";
+    }
+}
 void sellerpanel()
 {
     int choice;
