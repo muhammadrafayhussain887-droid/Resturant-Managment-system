@@ -2,7 +2,7 @@
 #include<string>
 #include<iomanip>
 using namespace std;
-int MainMenu();
+void MainMenu();
 void buyerpanel();
 void sellerpanel();
 void bill() ;
@@ -12,7 +12,7 @@ int main()
 		int choice;
 	do
 	{
-	MainMenu();
+	void MainMenu();
 	cout<<"Enter your choice";
 	cin>>choice;
 	switch(choice)
@@ -113,9 +113,7 @@ void sellerpanel()
 
     switch(choice)
     {
-        // MEMBER 1: MENU MANAGEMENT
-
-        case 1:
+	   case 1:
             cout<<"\n====== FOOD MENU ======\n";
             cout<<"1. Burger - Rs. 300\n";
             cout<<"2. Pizza - Rs. 800\n";
@@ -145,9 +143,6 @@ void sellerpanel()
             }
             break;
         }
-
-        // MEMBER 2: STOCK MANAGEMENT
-
         case 3:
             cout<<"\nAvailable Stock: "<<stock;
             break;
@@ -171,28 +166,4 @@ void sellerpanel()
             cout<<"\nInvalid Choice!";
     }
 }
-/*void sellerpanel()
-{
-    int choice;
 
-    cout<<"\n====== SELLER PANEL ======\n";
-    cout<<"1. View Menu\n";
-    cout<<"2. Add Food Item\n";
-
-    cout<<"Enter Choice: ";
-    cin>>choice;
-
-    switch(choice)
-    {
-        case 1:
-            cout<<"Displaying Menu...";
-            break;
-
-        case 2:
-            cout<<"Add New Food Item";
-            break;
-
-        default:
-            cout<<"Invalid Choice!";
-    }
-}*/
