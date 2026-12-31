@@ -92,7 +92,7 @@ void buyerpanel()
     cout<<"\nYour order selection is successful!";
     cout<<"\nQuantity: "<<quantity<<endl;
 
-    bill ();
+    bill (int,int);
 }
 void sellerpanel()
 {
