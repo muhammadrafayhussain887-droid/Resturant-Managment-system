@@ -5,8 +5,7 @@ using namespace std;
 void MainMenu();
 void buyerpanel();
 void sellerpanel();
-void bill() ;
-
+void bill(int choice, int quantity);
 int main()
 {
 		int choice;
@@ -166,4 +165,39 @@ void sellerpanel()
             cout<<"\nInvalid Choice!";
     }
 }
+
+void bill(int choice, int quantity)
+{
+    int price;
+
+    switch(choice)
+    {
+        case 1:
+            price = 300;
+            break;
+
+        case 2:
+            price = 800;
+            break;
+
+        case 3:
+            price = 250;
+            break;
+
+        case 4:
+            price = 200;
+            break;
+
+        case 5:
+            price = 100;
+            break;
+    }
+
+    cout<<"\n====== CUSTOMER BILL ======\n";
+    cout<<"Food Item: "<<choice<<endl;
+    cout<<"Quantity: "<<quantity<<endl;
+    cout<<"Price: Rs. "<<price<<endl;
+    cout<<"Total: Rs. "<<price * quantity<<endl;
+}
+
 
