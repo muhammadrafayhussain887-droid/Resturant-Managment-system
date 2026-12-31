@@ -2,9 +2,9 @@
 #include<string>
 #include<iomanip>
 using namespace std;
-int MainMenu();
-int buyerpanel();
-int sellerpanel();
+void MainMenu();
+void buyerpanel();
+void sellerpanel();
 int main()
 {
 		int choice;
