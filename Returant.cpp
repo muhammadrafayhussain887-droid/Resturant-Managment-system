@@ -5,7 +5,7 @@ using namespace std;
 void MainMenu();
 void buyerpanel();
 void sellerpanel();
-Void bill() ;
+void bill() ;
 
 int main()
 {
