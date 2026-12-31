@@ -2,7 +2,7 @@
 #include<string>
 #include<iomanip>
 using namespace std;
-void MainMenu();
+int MainMenu();
 void buyerpanel();
 void sellerpanel();
 void bill() ;
