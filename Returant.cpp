@@ -171,7 +171,7 @@ void sellerpanel()
             cout<<"\nInvalid Choice!";
     }
 }
-void sellerpanel()
+/*void sellerpanel()
 {
     int choice;
 
@@ -195,4 +195,4 @@ void sellerpanel()
         default:
             cout<<"Invalid Choice!";
     }
-}
+}*/
