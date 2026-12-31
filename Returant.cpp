@@ -32,7 +32,7 @@ int main()
 	}
 	}while(choice!=3);
 }
-MainMenu()
+void MainMenu()
 {
 	cout<<"\n==================================\n";
 	cout<<"======RESTURANT MANAGMENT SYSTEM======"<<endl;
