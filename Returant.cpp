@@ -97,3 +97,31 @@ sellerpanel()
 {
 	cout<<"Wellcome";
 }
+
+void bill()
+{
+    int price, quantity, total;
+
+    cout<<"\n====== GENERATE BILL ======\n";
+
+    cout<<"\nEnter item price: ";
+    cin>>price;
+
+    cout<<"Enter quantity: ";
+    cin>>quantity;
+
+    if(price <= 0 || quantity <= 0)
+    {
+        cout<<"\nInvalid price or quantity!";
+        return;
+    }
+
+    total = price * quantity;
+
+    cout<<"\n========== BILL ==========\n";
+    cout<<"Price: Rs. "<<price<<endl;
+    cout<<"Quantity: "<<quantity<<endl;
+    cout<<"--------------------------\n";
+    cout<<"Total Amount: Rs. "<<total<<endl;
+    cout<<"==========================\n";
+}
