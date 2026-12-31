@@ -11,7 +11,7 @@ int main()
 		int choice;
 	do
 	{
-	void MainMenu();
+	MainMenu();
 	cout<<"Enter your choice";
 	cin>>choice;
 	switch(choice)
@@ -92,7 +92,7 @@ void buyerpanel()
     cout<<"\nYour order selection is successful!";
     cout<<"\nQuantity: "<<quantity<<endl;
 
-    bill (int,int);
+    bill (choice,quantity);
 }
 void sellerpanel()
 {
@@ -118,6 +118,7 @@ void sellerpanel()
             cout<<"2. Pizza - Rs. 800\n";
             cout<<"3. Sandwich - Rs. 250\n";
             cout<<"4. Fries - Rs. 200\n";
+		   cout<<"5. Cold Drink - Rs. 100\n";
             break;
 
         case 2:
@@ -194,7 +195,28 @@ void bill(int choice, int quantity)
     }
 
     cout<<"\n====== CUSTOMER BILL ======\n";
-    cout<<"Food Item: "<<choice<<endl;
+    switch(choice)
+{
+    case 1:
+        cout<<"Food Item: Burger"<<endl;
+        break;
+
+    case 2:
+        cout<<"Food Item: Pizza"<<endl;
+        break;
+
+    case 3:
+        cout<<"Food Item: Sandwich"<<endl;
+        break;
+
+    case 4:
+        cout<<"Food Item: Fries"<<endl;
+        break;
+
+    case 5:
+        cout<<"Food Item: Cold Drink"<<endl;
+        break;
+}
     cout<<"Quantity: "<<quantity<<endl;
     cout<<"Price: Rs. "<<price<<endl;
     cout<<"Total: Rs. "<<price * quantity<<endl;
