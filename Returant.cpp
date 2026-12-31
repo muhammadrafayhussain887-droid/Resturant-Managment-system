@@ -96,35 +96,28 @@ void buyerpanel()
     bill ();
 }
 
-sellerpanel()
+void sellerpanel()
 {
-	cout<<"Wellcome";
-}
+    int choice;
 
-void bill()
-{
-    int price, quantity, total;
+    cout<<"\n====== SELLER PANEL ======\n";
+    cout<<"1. View Menu\n";
+    cout<<"2. Add Food Item\n";
 
-    cout<<"\n====== GENERATE BILL ======\n";
+    cout<<"Enter Choice: ";
+    cin>>choice;
 
-    cout<<"\nEnter item price: ";
-    cin>>price;
-
-    cout<<"Enter quantity: ";
-    cin>>quantity;
-
-    if(price <= 0 || quantity <= 0)
+    switch(choice)
     {
-        cout<<"\nInvalid price or quantity!";
-        return;
+        case 1:
+            cout<<"Displaying Menu...";
+            break;
+
+        case 2:
+            cout<<"Add New Food Item";
+            break;
+
+        default:
+            cout<<"Invalid Choice!";
     }
-
-    total = price * quantity;
-
-    cout<<"\n========== BILL ==========\n";
-    cout<<"Price: Rs. "<<price<<endl;
-    cout<<"Quantity: "<<quantity<<endl;
-    cout<<"--------------------------\n";
-    cout<<"Total Amount: Rs. "<<total<<endl;
-    cout<<"==========================\n";
 }
