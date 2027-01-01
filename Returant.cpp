@@ -44,11 +44,12 @@ void buyerpanel()
 
     cout<<"\n====== BUYER PANEL ======\n";
 
-    cout<<"\n1. Burger";
-    cout<<"\n2. Pizza";
-    cout<<"\n3. Sandwich";
-    cout<<"\n4. Fries";
-    cout<<"\n5. Cold Drink";
+    cout<<"\n====== FOOD MENU ======\n";
+            cout<<"1. Burger - Rs. 300\n";
+            cout<<"2. Pizza - Rs. 800\n";
+            cout<<"3. Sandwich - Rs. 250\n";
+            cout<<"4. Fries - Rs. 200\n";
+		   cout<<"5. Cold Drink - Rs. 100\n";
 
     cout<<"\n\nSelect Food Item: ";
     cin>>choice;
